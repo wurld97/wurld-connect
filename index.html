@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>Wurld Connect</title>
+<style>
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:#080808;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+header {
+  padding:25px 20px;
+  border-bottom:1px solid #292929;
+}
+h1 {margin:0;color:#fff;font-size:27px}
+h1 span {color:#a855f7}
+header p {color:#888;font-size:13px}
+main {padding:25px 20px}
+.card {
+  background:#151515;
+  border:1px solid #292929;
+  border-radius:16px;
+  padding:22px;
+  margin-bottom:20px;
+}
+h2 {font-size:20px}
+p {color:#aaa;line-height:1.6}
+button {
+  width:100%;
+  padding:16px;
+  background:#9333ea;
+  color:white;
+  border:0;
+  border-radius:10px;
+  font-size:16px;
+  font-weight:bold;
+  margin-top:12px;
+}
+button:active {opacity:.8}
+footer {
+  text-align:center;
+  color:#666;
+  padding:25px;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>WURLD <span>CONNECT</span></h1>
+  <p>Your social connection space.</p>
+</header>
+
+<main>
+  <div class="card">
+    <h2>Welcome to Wurld Connect</h2>
+    <p>Your personal space for connecting with people on Facebook.</p>
+  </div>
+
+  <div class="card">
+    <h2>Find Friends</h2>
+    <p>Discover people and send friend requests through Facebook.</p>
+    <button onclick="window.open('https://www.facebook.com/friends/','_blank')">
+      Find Friends
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>Friend Requests</h2>
+    <p>Check and manage your Facebook friend requests.</p>
+    <button onclick="window.open('https://www.facebook.com/friends/requests/','_blank')">
+      View Requests
+    </button>
+  </div>
+</main>
+
+<footer>WURLD CONNECT © 2026</footer>
+
+</body>
+</html>
