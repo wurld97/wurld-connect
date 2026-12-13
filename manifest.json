@@ -1,0 +1,12 @@
+
+{
+  "name": "Wurld Connect",
+  "short_name": "Wurld",
+  "description": "Your personal social connection app",
+  "start_url": "/wurld-connect/",
+  "scope": "/wurld-connect/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "portrait"
+}
