@@ -6,7 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
 <title>Wurld Connect</title>
-<style>
+<link rel="manifest" href="manifest.json">
+  <style>
 * {box-sizing:border-box}
 body {
   margin:0;
@@ -51,7 +52,12 @@ footer {
 }
 </style>
 </head>
-<body>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/wurld-connect/service-worker.js");
+}
+</script>
+  <body>
 
 <header>
   <h1>WURLD <span>CONNECT</span></h1>
